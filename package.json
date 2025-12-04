@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "prettier": "^3.7.4",
+    "puppeteer": "^24.32.0"
+  },
+  "scripts": {
+    "dev": "node app.mjs"
+  }
+}
